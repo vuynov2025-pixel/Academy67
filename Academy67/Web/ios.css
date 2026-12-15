@@ -1,0 +1,9 @@
+/* Оболочка iOS не заменяет оригинальные анимации и цвета сайта. */
+html{-webkit-text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent}
+@media (max-width:760px){
+  .auth-card .input,.input,.textarea,.select{font-size:max(16px,1em)}
+  .topbar :is(.icon-btn,.burger),.board-guest-actions .icon-btn{min-width:42px;min-height:42px}
+  .snow-actions .btn,.auth-tabs .auth-tab{min-height:44px}
+  .auth-tools{touch-action:manipulation}
+}

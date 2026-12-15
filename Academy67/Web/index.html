@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' academy67:; style-src 'self' academy67: 'unsafe-inline'; img-src 'self' academy67: https:; media-src 'self' academy67: https:; font-src 'self' academy67:; connect-src 'self' https://bbrmmkggaqvwjtdleohv.supabase.co wss://bbrmmkggaqvwjtdleohv.supabase.co; frame-src https://www.youtube-nocookie.com https://rutube.ru; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./theme-init.js"></script>
+<script src="./preferences.js"></script>
+<script src="./ios.js"></script>
+<title>Академия 67 — образовательная платформа</title>
+<meta name="description" content="Личный кабинет обучающегося и преподавателя: учебные материалы, домашние задания, записи занятий, расписание и абонементы.">
+<link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./layout.css">
+<link rel="stylesheet" href="./theme.css">
+<link rel="stylesheet" href="./motion.css">
+<link rel="stylesheet" href="./online-lessons.css">
+<link rel="stylesheet" href="./preferences.css">
+<link rel="stylesheet" href="./ios.css">
+</head>
+<body>
+<a class="skip-link" href="#view">К основному содержимому</a>
+<div id="introOverlay" class="intro-overlay">
+  <div class="intro-bg"></div>
+  <video id="introVideo" class="intro-video" muted playsinline preload="none" src="./intro.mp4"></video>
+  <img id="introLogo" class="intro-logo" src="./intro-logo.png" alt="">
+  <button id="introSkip" class="intro-skip" type="button">Пропустить</button>
+  <button id="introStart" class="intro-start" type="button" hidden>Воспроизвести</button>
+</div>
+<template id="snowPhoto"><img class="snow-photo" src="./snow.jpg" width="960" height="1280" alt=""></template>
+<div id="app"></div>
+<template id="loginRejectedPhoto"><img src="./login-rejected.jpg" alt=""></template>
+<template id="loginAcceptedPhoto"><img src="./login-accepted.jpg" alt=""></template>
+<div id="modalRoot"></div>
+<div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+<noscript><p style="padding:24px;font-family:sans-serif">Для работы платформы нужен включённый JavaScript.</p></noscript>
+<script src="./supabase.js"></script>
+<script src="./config.js"></script>
+<script src="./core.js"></script>
+<script src="./views.js"></script>
+<script src="./dialogs.js"></script>
+<script src="./events.js"></script>
+<script src="./intro.js"></script>
+</body>
+</html>
